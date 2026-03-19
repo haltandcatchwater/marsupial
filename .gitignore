@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.joey_state.json
+*.sock
+.env
+.env.*
+recordings/
